@@ -72,5 +72,5 @@ See [LICENSE](LICENSE).
 128 BPM, 3:17: ein einziges langes Bassmotiv, viel Raum und Stille, eine sehr zurückgesetzte
 Fläche als einziges „Eindruck"-Element, Raum-Sektion bei 2:00. **Cover klicken = Player öffnet
 sich** ( alternativ der Raw-Stream oben). Artist: Sven; produziert in Zusammenarbeit mit
-Clowy / Kali-Clow. Alle Rechte vorbehalten — „Raumdruck" ist eine Marke von Sven Hotzkow;
+Clowy. Alle Rechte vorbehalten — „Raumdruck" ist eine Marke von Sven Hotzkow;
 Weiterverbreitung oder Upload des Audios ohne schriftliche Genehmigung untersagt (siehe LICENSE).

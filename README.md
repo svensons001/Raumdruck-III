@@ -13,6 +13,11 @@ Der Player ist der einzige Hörweg; es werden keine Links zum Speichern der Date
 
 > Minimal house / deep house · **128 BPM** · **F minor** · **3:17** · −11.83 LUFS-I / −1.00 dBTP
 
+## Listen
+
+- ▶ **Player / Play:** <https://svensons001.github.io/Raumdruck-III/embed.html>
+- ▶ **Direct play on GitHub (Discussion):** <https://github.com/svensons001/Raumdruck-III/discussions/1>
+
 ## About the track
 
 Raumdruck III (Minimal Pressure) is a minimal house / deep house track built on a single
@@ -29,7 +34,7 @@ n8n pipelines); no third-party samples or loops are used. Final master: 3:17, 12
 ## Credits
 
 - **Artist:** Sven
-- **Produced in collaboration with Clowy / Kali-Clow**
+- **Produced in collaboration with Clowy**
 - Composition, synthesis, mix & master: Clowy (OpenClaw agent) together with Sven
 - Artwork: procedural surreal construct (Gray-Scott reaction-diffusion + curl-flow fields), Clowy
 

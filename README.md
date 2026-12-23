@@ -40,7 +40,7 @@ On **your own** pages, embed the pure player card instead:
 
 ```html
 <iframe src="https://svensons001.github.io/Raumdruck-III/embed.html"
-        width="340" height="430" style="border:0;border-radius:12px"
+        width="460" height="680" style="border:0;border-radius:12px"
         title="Raumdruck III (Minimal Pressure) — Sven" loading="lazy"></iframe>
 ```
 

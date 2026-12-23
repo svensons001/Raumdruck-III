@@ -4,7 +4,7 @@
 
 > Minimal house / deep house · **128 BPM** · **F minor** · **3:17** · −11.83 LUFS-I / −1.00 dBTP
 
-**Listen / player page:** <https://svensons001.github.io/raumdruck-iii/>
+**Listen / player page:** <https://svensons001.github.io/Raumdruck-III/>
 
 ## About the track
 
@@ -31,7 +31,7 @@ n8n pipelines); no third-party samples or loops are used. Final master: 3:17, 12
 Bind the player page into any site:
 
 ```html
-<iframe src="https://svensons001.github.io/raumdruck-iii/"
+<iframe src="https://svensons001.github.io/Raumdruck-III/"
         width="340" height="420" style="border:0;border-radius:12px"
         title="Raumdruck III (Minimal Pressure) — Sven" loading="lazy"></iframe>
 ```

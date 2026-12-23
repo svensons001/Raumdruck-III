@@ -6,8 +6,8 @@
 
 *Click the cover = the player opens. / Cover klicken = Player öffnet sich.*
 
-🎧 **Direkt abspielen / Direct play:** <https://raw.githubusercontent.com/svensons001/Raumdruck-III/main/raumdruck-iii.mp3> — raw stream (`audio/mp3`, range-supported); desktop browsers play it inline, otherwise it downloads.
-*GitHub's blob preview renders no player for a 7.5 MB file ("can't show files that are this big"), so the player page above is the primary way to listen.*
+*The player is the only listening path; no file-saving links are offered. /
+Der Player ist der einzige Hörweg; es werden keine Links zum Speichern der Datei angeboten.*
 
 # Raumdruck III (Minimal Pressure)
 

@@ -31,8 +31,8 @@ n8n pipelines); no third-party samples or loops are used. Final master: 3:17, 12
 Bind the player page into any site:
 
 ```html
-<iframe src="https://svensons001.github.io/Raumdruck-III/"
-        width="340" height="420" style="border:0;border-radius:12px"
+<iframe src="https://svensons001.github.io/Raumdruck-III/embed.html"
+        width="340" height="430" style="border:0;border-radius:12px"
         title="Raumdruck III (Minimal Pressure) — Sven" loading="lazy"></iframe>
 ```
 

@@ -57,7 +57,7 @@ On **your own** pages, embed the pure player card instead:
 | `cover.jpg` | Artwork, 3000×3000 (Zeichen edition) |
 | `index.html` | Landing page with player + embed docs (GitHub Pages) |
 | `embed.html` | Pure player card for iframes (GitHub Pages) |
-| `LICENSE` | Proprietary license + trademark notice |
+| `LICENSE` | Polyform Noncommercial 1.0.0 + trademark notice |
 
 ## License
 
